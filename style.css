@@ -1,0 +1,282 @@
+/* Google Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 500px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Input Section */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* Input Box */
+#taskInput {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+}
+
+#taskInput:focus {
+    border-color: #2575fc;
+}
+
+/* Add Button */
+#addTaskBtn {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #2575fc;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#addTaskBtn:hover {
+    background: #1d5dd8;
+}
+
+/* Task List */
+#taskList {
+    list-style: none;
+}
+
+/* Individual Task */
+#taskList li {
+    background: #f4f4f4;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Completed Task */
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Buttons Container */
+.buttons {
+    display: flex;
+    gap: 8px;
+}
+
+/* Complete Button */
+.complete-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 7px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.complete-btn:hover {
+    background: #218838;
+}
+
+/* Delete Button */
+.delete-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 7px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #c82333;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    #addTaskBtn {
+        width: 100%;
+    }
+}
+
+/* Header */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+/* Dark Mode Button */
+#themeToggle{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#333;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#themeToggle:hover{
+    transform:scale(1.1);
+}
+
+/* Dark Mode */
+
+body.dark{
+    background:linear-gradient(135deg,#141E30,#243B55);
+}
+
+body.dark .container{
+    background:#222;
+    color:white;
+}
+
+body.dark .subtitle{
+    color:#ccc;
+}
+
+body.dark #taskInput{
+    background:#333;
+    color:white;
+    border:2px solid #555;
+}
+
+body.dark #taskList li{
+    background:#333;
+    color:white;
+}
+
+body.dark #addTaskBtn{
+    background:#00b894;
+}
+
+body.dark #addTaskBtn:hover{
+    background:#009970;
+}
+
+/* ---------------- HEADER ---------------- */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    margin-bottom:25px;
+}
+
+.header-left{
+    display:flex;
+    flex-direction:column;
+}
+
+#currentDate{
+    margin-top:8px;
+    color:#777;
+    font-size:14px;
+    font-weight:500;
+}
+
+/* Theme Button */
+
+#themeToggle{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    background:#222;
+    color:white;
+    font-size:20px;
+    transition:0.3s;
+}
+
+#themeToggle:hover{
+    transform:scale(1.1);
+}
+
+/* ------------ DARK MODE ------------ */
+
+body.dark{
+    background:linear-gradient(135deg,#141E30,#243B55);
+}
+
+body.dark .container{
+    background:#222;
+    color:white;
+}
+
+body.dark .subtitle{
+    color:#ccc;
+}
+
+body.dark #currentDate{
+    color:#bbb;
+}
+
+body.dark #taskInput{
+    background:#333;
+    color:white;
+    border:2px solid #555;
+}
+
+body.dark #taskList li{
+    background:#333;
+    color:white;
+}
+
+body.dark #addTaskBtn{
+    background:#00b894;
+}
+
+body.dark #addTaskBtn:hover{
+    background:#009970;
+}
